@@ -22,3 +22,11 @@
 - Architetto
 - Azienda edile
 - Città / Condominio
+
+## 5) Ambito del progetto
+- Planimetria appartamento
+- Budget massimo
+- tempo
+- risorse umane impiegate
+- Scelta architetti
+- Scelta mobilificio
