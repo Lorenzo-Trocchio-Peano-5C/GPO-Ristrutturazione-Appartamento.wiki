@@ -5,4 +5,17 @@
 - L' appartamento è stato acquistato in data 31/08/2019 dai miei genitori e mi è stato regalato per il mio diciottesimo compleanno.
 
 ## 2) Benefici e vantaggi
-- Avere una casa nella zona limitrofa all'università e all'azienda dove lavoro, mi permette di risparmiare sull' abbonamento dei mezzi pubblici, di minimizzare i ritardi e di riposarmi di più.
+- Avere una casa nella zona limitrofa all'università e all'azienda dove lavoro, mi permette di:
+  - risparmiare sull' abbonamento dei mezzi pubblici;
+  - minimizzare i ritardi;
+  - riposarmi di più; 
+  - vivere da solo;
+  - aumentare il valore di vendità dell'appartamento.
+
+## 3) Obiettivi del progetto
+- Elenco obiettivi:
+  - Creare un open space
+  - Dipingere i muri
+
+## 4) Attori principali e il loro ruolo (STAKHOLDERs)
+* apr
