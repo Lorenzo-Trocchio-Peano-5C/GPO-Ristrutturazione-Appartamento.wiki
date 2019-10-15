@@ -18,4 +18,7 @@
   - Dipingere i muri
 
 ## 4) Attori principali e il loro ruolo (STAKHOLDERs)
-* apr
+- Me stesso
+- Architetto
+- Azienda edile
+- Città / Condominio
