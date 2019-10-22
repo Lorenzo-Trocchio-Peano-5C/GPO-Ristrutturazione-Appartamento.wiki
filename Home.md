@@ -1,6 +1,6 @@
 # Project Charter Trocchio Lorenzo
-### Appartamento in discrete condizioni da ristrutturare
-È importante creare un Project Charter preciso per prevenire discrete spese e lavor
+## Appartamento in discrete condizioni da ristrutturare
+È importante creare un Project Charter preciso per prevenire discrete spese e lavorare bene con gli altri protagonisti del progetto.
 
 
 ## 1) Obiettivi del progetto
@@ -20,10 +20,12 @@
 - L' appartamento è stato acquistato in data 31/08/2019 dai miei genitori e mi è stato regalato per il mio diciottesimo compleanno, finalmente.
 
 ## 4) Attori principali e il loro ruolo (STAKHOLDERs)
-- Me stesso
-- Architetto
-- Azienda edile
-- Città / Condominio
+- Committente: Me stesso
+- Project Manager: Me stesso
+- Architetto: archX
+- Azienda edile: ristrutturazione edile S.r.l
+- Finanzieri: Banca, Genitori, Me stesso
+- Permessi: Comune, Condominio
 
 ## 5) Ambito del progetto
 - Planimetria appartamento
