@@ -5,32 +5,51 @@
 
 ## 1) Obiettivi del progetto
 - Elenco obiettivi:
-  - Creare un open space
-  - Dipingere i muri
+  - Modernizzare la mia casa;
+  - Creare un open space dove possibile;
+  - Dipingere i muri;
+  - Creare uno sgabuzzino;
+  - Creare una stanza per gli ospiti;
+  - Togliere la vasca e mettere una doccia;
+
 
 ## 2) Benefici e vantaggi
-- Avere una casa nella zona limitrofa all'università e all'azienda dove lavoro, mi permette di:
-  - risparmiare sull' abbonamento dei mezzi pubblici;
-  - minimizzare i ritardi;
-  - riposarmi di più; 
-  - vivere da solo;
-  - aumentare il valore di vendità dell'appartamento.
+- Vantaggi:
+ - Avere una casa nella zona limitrofa all'università e all'azienda dove lavoro, mi permette di:
+   - risparmiare sull' abbonamento dei mezzi pubblici;
+   - minimizzare i ritardi;
+   - riposarmi di più; 
+   - vivere da solo;
+   - aumentare il valore di vendità dell'appartamento;
 
 ## 3) Descrizione concisa dell'idea 
 - L' appartamento è stato acquistato in data 31/08/2019 dai miei genitori e mi è stato regalato per il mio diciottesimo compleanno, finalmente.
 
 ## 4) Attori principali e il loro ruolo (STAKHOLDERs)
-- Committente: Me stesso
-- Project Manager: Me stesso
-- Architetto: archX
-- Azienda edile: ristrutturazione edile S.r.l
-- Finanzieri: Banca, Genitori, Me stesso
-- Permessi: Comune, Condominio
+- Committente: Me stesso;
+- Project Manager: Me stesso;
+- Architetto: archX;
+- Azienda edile: ristrutturazione edile S.r.l;
+- Finanzieri: Banca, Genitori, Me stesso;
+- Permessi: Città, Condominio;
 
 ## 5) Ambito del progetto
-- Planimetria appartamento
-- Budget massimo
-- tempo
-- risorse umane impiegate
-- Scelta architetti
-- Scelta mobilificio
+- Planimetria appartamento;
+- Budget massimo;
+- Tempo;
+- Risorse umane impiegate;
+- Scelta architetti;
+- Scelta mobilificio;
+
+## 6) Analisi dei rischi
+- I principali rischi e fattori negativi che possono esserci sono:
+ - Danni accidentali all'appartamento che provocano l'allungamento dei lavori;
+ - L'azienda edile, l'architetto, la Città o il condominio potrebbero far ritardare e far posticipare i lavori;
+ - Imprevisti;
+ - Fattori a cui non ho pensato;
+
+## 7) Piano logico-temporale
+
+## 8) Piano dei costi
+
+## 9) Procedure di verifica dell'avanzamento lavori e di comunicazione
