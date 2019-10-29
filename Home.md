@@ -46,13 +46,16 @@
 
 ## 6) Analisi dei rischi
 - I principali rischi e fattori negativi che possono esserci sono:
+ - Non avere abbastanza soldi nonostante la parte che avevo riservato;
+ - Cambio accordi;
  - Danni accidentali all'appartamento che provocano l'allungamento dei lavori;
  - L'azienda edile, l'architetto, la Città o il condominio potrebbero far ritardare e far posticipare i lavori;
  - Imprevisti;
  - Fattori a cui non ho pensato;
 
 ## 7) Piano logico-temporale
+GANTT
 
 ## 8) Piano dei costi
-
+Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
 ## 9) Procedure di verifica dell'avanzamento lavori e di comunicazione
