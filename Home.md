@@ -58,6 +58,7 @@ GANTT
 
 ## 8) Piano dei costi
 - Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
+  - 
 
 ## 9) Procedure di verifica dell'avanzamento lavori e di comunicazione
 - Si controlla il procedimento del lavoro e le varie milestones:
