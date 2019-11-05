@@ -55,7 +55,8 @@
   - Fattori a cui non ho pensato;
 
 ## 7) Piano logico-temporale
-GANTT
+
+![](https://github.com/Lorenzo-Trocchio-Peano-5C/GPO-Ristrutturazione-Appartamento/blob/master/Planning%20Roadmap.png)
 
 ## 8) Piano dei costi
 - Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
