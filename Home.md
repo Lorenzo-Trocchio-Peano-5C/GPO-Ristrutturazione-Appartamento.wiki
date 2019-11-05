@@ -39,11 +39,15 @@
 ## 5) Ambito del progetto
 - Ambito:
   - Planimetria appartamento;
-  - Budget massimo;
-  - Tempo;
+  - Budget massimo intorno ai 35000;
+  - Tempo approssimativo un mese, salvo imprevisti;
+  - Scelta architetti:
+     - Ricerca su internet, televisione, pubblicità;
+     - Consulenze, preventivi e colloqui per valutare la scelta;
+     - Proposta prototipo;
+  - Scelta mobilificio: 
+     - Mobili moderni e gradevoli alla vista;
   - Risorse umane impiegate;
-  - Scelta architetti;
-  - Scelta mobilificio;
 
 ## 6) Analisi dei rischi
 - I principali rischi e fattori negativi che possono esserci sono:
