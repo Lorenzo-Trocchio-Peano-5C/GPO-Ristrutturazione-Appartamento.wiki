@@ -27,7 +27,7 @@
 - Idea:
    - L' appartamento è stato acquistato in data 31/08/2019 dai miei genitori e mi è stato regalato per il mio diciottesimo compleanno, finalmente.
 
-## 4) Attori principali e il loro ruolo (STAKHOLDERs)
+## 4) Attori principali e i rispettivi ruoli
 - Stakholders:
   - Committente: Me stesso;
   - Project Manager: Me stesso;
@@ -59,7 +59,7 @@
 ![](https://github.com/Lorenzo-Trocchio-Peano-5C/GPO-Ristrutturazione-Appartamento/blob/master/Planning%20Roadmap.png)
 
 ## 8) Piano dei costi
-- Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
+   - Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
 
 ## 9) Procedure di verifica dell'avanzamento lavori e di comunicazione
 - Si controlla il procedimento del lavoro e le varie milestones:
