@@ -5,22 +5,23 @@
 
 ## 1) Obiettivi del progetto
 - Elenco obiettivi:
-  - Modernizzare la mia casa;
-  - Creare un open space dove possibile;
-  - Dipingere i muri;
+  - Creare uno spazio per la lavatrice e gestirne i tempi con un impianto domotico;
+  - Togliere la vasca e mettere una doccia;
   - Creare uno sgabuzzino;
   - Creare una stanza per gli ospiti;
-  - Togliere la vasca e mettere una doccia;
+  - Dipingere i muri;
+
+
 
 
 ## 2) Benefici e vantaggi
 - Vantaggi:
    - Avere una casa nella zona limitrofa all'università e all'azienda dove lavoro, mi permette di:
-   - risparmiare sull' abbonamento dei mezzi pubblici;
-   - minimizzare i ritardi;
-   - riposarmi di più; 
-   - vivere da solo;
-   - aumentare il valore di vendità dell'appartamento;
+   - Risparmiare sull' abbonamento dei mezzi pubblici;
+   - Minimizzare i ritardi;
+   - Riposarmi di più; 
+   - Vivere da solo;
+   - Aumentare il valore di vendità dell'appartamento;
 
 ## 3) Descrizione concisa dell'idea
 - Idea:
@@ -58,7 +59,6 @@ GANTT
 
 ## 8) Piano dei costi
 - Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
-  - 
 
 ## 9) Procedure di verifica dell'avanzamento lavori e di comunicazione
 - Si controlla il procedimento del lavoro e le varie milestones:
