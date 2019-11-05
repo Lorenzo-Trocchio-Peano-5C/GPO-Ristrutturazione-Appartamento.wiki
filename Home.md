@@ -15,8 +15,7 @@
 
 
 ## 2) Benefici e vantaggi
-- Vantaggi:
-   - Avere una casa nella zona limitrofa all'università e all'azienda dove lavoro, mi permette di:
+- Avere una casa nella zona limitrofa all'università e all'azienda dove lavoro, mi permette di:
    - Risparmiare sull' abbonamento dei mezzi pubblici;
    - Minimizzare i ritardi;
    - Riposarmi di più; 
