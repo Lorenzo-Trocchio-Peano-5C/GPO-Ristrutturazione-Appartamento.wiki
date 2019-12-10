@@ -1,30 +1,32 @@
 # Project Charter Trocchio Lorenzo
+
 ## Appartamento in discrete condizioni da ristrutturare
 È importante creare un Project Charter preciso per prevenire discrete spese e lavorare bene con gli altri protagonisti del progetto.
 
 
-## 1) Obiettivi del progetto
-- Elenco obiettivi:
-  - Creare uno spazio per la lavatrice e gestirne i tempi con un impianto domotico;
-  - Togliere la vasca e mettere una doccia;
-  - Creare uno sgabuzzino;
-  - Creare una stanza per gli ospiti;
-  - Dipingere i muri;
 
+## 1) Descrizione concisa dell'idea
+- Idea:
+   - L' appartamento è stato acquistato in data 31/10/2019 dai miei genitori e mi è stato regalato per il mio diciottesimo compleanno. Vorrei renderlo più moderno. La ristrutturazione e i lavori dovrebbero completarsi in circa un mese a partire dal 12/11/2019, data approssimativa per l' inizio dei lavori.
 
 
 
 ## 2) Benefici e vantaggi
-- Avere una casa nella zona limitrofa all'università e all'azienda dove lavoro, mi permette di:
-   - Risparmiare sull' abbonamento dei mezzi pubblici;
-   - Minimizzare i ritardi;
-   - Riposarmi di più; 
-   - Vivere da solo;
+- Avere una casa ristrutturata, mi permette di:
+   - 
    - Aumentare il valore di vendità dell'appartamento;
 
-## 3) Descrizione concisa dell'idea
-- Idea:
-   - L' appartamento è stato acquistato in data 31/08/2019 dai miei genitori e mi è stato regalato per il mio diciottesimo compleanno, finalmente.
+
+
+
+## 3) Obiettivi del progetto
+- Elenco obiettivi:
+  - Creare uno spazio per la lavatrice;
+  - Togliere la vasca e mettere una doccia;
+  - Creare uno sgabuzzino;
+  - Creare una stanza per gli ospiti;
+  - Dipingere di bianco i muri del bagno e della camera degli ospiti;
+
 
 ## 4) Attori principali e i rispettivi ruoli
 - Stakholders:
