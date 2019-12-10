@@ -7,13 +7,14 @@
 
 ## 1) Descrizione concisa dell'idea
 - Idea:
-   - L' appartamento è stato acquistato in data 31/10/2019 dai miei genitori e mi è stato regalato per il mio diciottesimo compleanno. Vorrei renderlo più moderno. La ristrutturazione e i lavori dovrebbero completarsi in circa un mese a partire dal 12/11/2019, data approssimativa per l' inizio dei lavori.
+   - L' appartamento è stato acquistato in data 31/10/2019 dai miei genitori e mi è stato regalato per il mio diciottesimo compleanno. Vorrei renderlo più moderno. La ristrutturazione e i lavori dovrebbero completarsi in circa un mese a partire dal 12/11/2019, data approssimativa per l' inizio dei lavori. L'appartamento misura circa 50 mq.
 
 
 
 ## 2) Benefici e vantaggi
 - Avere una casa ristrutturata, mi permette di:
-   - 
+   - Rendere l' appartamento più gradevole alla vista e più moderno;
+   - Avere una stanza per eventuali ospiti;
    - Aumentare il valore di vendità dell'appartamento;
 
 
@@ -21,26 +22,26 @@
 
 ## 3) Obiettivi del progetto
 - Elenco obiettivi:
-  - Creare uno spazio per la lavatrice;
   - Togliere la vasca e mettere una doccia;
-  - Creare uno sgabuzzino;
-  - Creare una stanza per gli ospiti;
+  - Creare uno sgabuzzino di 1mq circa;
+  - Creare una stanza per gli ospiti alzando un muro in cucina;
   - Dipingere di bianco i muri del bagno e della camera degli ospiti;
+  - Finire i lavori in un mese, approssimativamente;
+  - Budget massimo intorno ai € 35000;
 
 
 ## 4) Attori principali e i rispettivi ruoli
 - Stakholders:
-  - Committente: Me stesso;
+  - Committente/Proprietario: Me stesso;
   - Project Manager: Me stesso;
-  - Architetto: archX;
-  - Azienda edile: ristrutturazione edile S.r.l;
+  - Architetto archX: realizzare la mappatura dell' appartamento secondo miei criteri;
+  - Azienda edile ristrutturazione edile S.r.l: accettare il progetto e lavorare all' abitazione;
   - Finanzieri: Banca, Genitori, Me stesso;
   - Permessi: Città, Condominio;
 
-## 5) Ambito del progetto
+## 5) Ambito del progetto //WBS
 - Ambito:
   - Planimetria appartamento;
-  - Budget massimo intorno ai 35000;
   - Tempo approssimativo un mese, salvo imprevisti;
   - Scelta architetti:
      - Ricerca su internet, televisione, pubblicità;
@@ -48,7 +49,6 @@
      - Proposta prototipo;
   - Scelta mobilificio: 
      - Mobili moderni e gradevoli alla vista;
-  - Risorse umane impiegate;
 
 ## 6) Analisi dei rischi
 - I principali rischi e fattori negativi che possono esserci sono:
