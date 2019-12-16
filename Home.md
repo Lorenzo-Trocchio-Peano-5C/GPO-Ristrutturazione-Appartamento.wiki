@@ -26,8 +26,9 @@
   - Creare uno sgabuzzino di 1mq circa;
   - Creare una stanza per gli ospiti alzando un muro in cucina;
   - Dipingere di bianco i muri del bagno e della camera degli ospiti;
+  - Cambiare i mobili più antichi e rimpiazzarli con qualcosa di moderno;
   - Finire i lavori in un mese, approssimativamente;
-  - Budget massimo intorno ai € 35000;
+  - Budget massimo intorno ai € 5000;
 
 
 ## 4) Attori principali e i rispettivi ruoli
@@ -53,22 +54,30 @@
 ## 6) Analisi dei rischi
 - I principali rischi e fattori negativi che possono esserci sono:
   - Non avere abbastanza soldi nonostante la parte che avevo riservato;
-  - Cambio accordi;
+  - Cambio accordi, permessi revocati e impossibile cambiare la disposizione dei muri;
   - Danni accidentali all'appartamento che provocano l'allungamento dei lavori;
+  - Danni accidentali agli addetti ai lavori;
   - L'azienda edile, l'architetto, la Città o il condominio potrebbero far ritardare e far posticipare i lavori;
-  - Imprevisti;
-  - Fattori a cui non ho pensato;
+  - Fattori a cui non ho pensato e imprevisti;
 
 ## 7) Piano logico-temporale
 
 ![](https://github.com/Lorenzo-Trocchio-Peano-5C/GPO-Ristrutturazione-Appartamento/blob/master/Planning%20Roadmap.png)
 
 ## 8) Piano dei costi
-   - Partendo dalla lista delle attività come definito nell'ambito del progetto, posso fare una stima dei costi delle varie attività e la somma totale di tali costi costituisce il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato.
+   - Partendo dalla lista delle attività come definito nella WBS e ricordando che il mio budget è di € 5000, posso fare una stima dei costi delle varie attività: la somma totale di tali costi costituirà il preventivo del progetto. Devo poi considerare una riserva per gli imprevisti e per le attività a cui non ho pensato:
+
+  - Planimetria: € 300;
+  - Materiale ristrutturazione totale: € 1300;
+  - Addetti, azienda e architetto: € 1200;
+  - Muri e lavori relativi: € 1700;
+
 
 ## 9) Procedure di verifica dell'avanzamento lavori e di comunicazione
 - Si controlla il procedimento del lavoro e le varie milestones:
+   - Inizio progetto;
    - Completamento muri, pavimento, soffitto, finestre, porte, accessori e tubature;
    - Completamento impianti idraulici, elettrici e domotici vari;
+   - Disposizione mobilio;
    - Fine installazione cucina moderna;
   
