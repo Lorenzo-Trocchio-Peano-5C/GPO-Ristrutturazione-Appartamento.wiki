@@ -40,16 +40,8 @@
   - Finanzieri: Banca, Genitori, Me stesso;
   - Permessi: Città, Condominio;
 
-## 5) Ambito del progetto //WBS
-- Ambito:
-  - Planimetria appartamento;
-  - Tempo approssimativo un mese, salvo imprevisti;
-  - Scelta architetti:
-     - Ricerca su internet, televisione, pubblicità;
-     - Consulenze, preventivi e colloqui per valutare la scelta;
-     - Proposta prototipo;
-  - Scelta mobilificio: 
-     - Mobili moderni e gradevoli alla vista;
+## 5) WBS
+![](https://github.com/Lorenzo-Trocchio-Peano-5C/GPO-Ristrutturazione-Appartamento/blob/master/WBSTrocchio.PNG)
 
 ## 6) Analisi dei rischi
 - I principali rischi e fattori negativi che possono esserci sono:
